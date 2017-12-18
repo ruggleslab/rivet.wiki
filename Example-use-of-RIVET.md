@@ -19,7 +19,7 @@ The following steps must be completed before navigating to transcription, transl
 5. The option for platform and statistical method on the sidebar panel can be adjusted.  For this example the default, RNA seq and limma, are appropriate.  
 6.  Upon completion of all input information, navigate to any tab or hit download to download the completed statistical analysis.  The file will contain all genes as rows and fold-change, p-value, and adjusted p-value as columns.
 
-#Transcription, Translation, and Translational Efficiency
+# Transcription, Translation, and Translational Efficiency
 The layout of these 3 panels is comparable, so the instructions below can be used for either transcription, translation, and translational efficiency.  Translational Efficiency has an additional option in the sidebar to choose between log 2 ratio and interaction method.
 1. Navigate to transcription tab.
 2. A volcano plot will be automatically generated in the main panel.  The slider on the left panel will allow the user to select genes given a particular threshold.  Genes that pass the criteria in the left panel will be displayed in blue on the volcano plot.  For instance, if the user moves the slider to 2 in the log fold-change, the volcano plot will adjust to display genes in blue that have greater than 2 fold change with a p-value less than 0.05.
